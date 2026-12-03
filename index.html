@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saadi Dental Clinic | عيادة طب وجراحة الأسنان — عين البيضاء</title>
+  <meta name="description" content="Saadi Dental Clinic — عيادة طب وجراحة الأسنان، Dr. Saadi. طريق خنشلة، عين البيضاء، ولاية أم البواقي. هاتف: 0668790423. أوقات العمل: السبت إلى الخميس 09:00–15:00، الجمعة مغلق.">
+  <meta name="theme-color" content="#1565D8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Saadi Dental Clinic | عيادة طب وجراحة الأسنان">
+  <meta property="og:description" content="رعاية متكاملة لطب وجراحة الأسنان — طريق خنشلة، عين البيضاء، ولاية أم البواقي.">
+  <meta property="og:locale" content="ar_DZ">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231565D8'/%3E%3Cg transform='translate(4 4)'%3E%3Cpath fill='%23fff' d='M12 5.4C10.7 4.1 9.3 3.5 7.8 3.5 5.2 3.5 3.6 5.6 3.6 8.1c0 2.3 1 3.9 1.6 6 .5 1.8.8 4 1.2 5.6.3 1 .9 1.5 1.6 1.5.9 0 1.2-.9 1.6-2.3.4-1.4 1-3 2.4-3s2 1.6 2.4 3c.4 1.4.7 2.3 1.6 2.3.7 0 1.3-.5 1.6-1.5.4-1.6.7-3.8 1.2-5.6.6-2.1 1.6-3.7 1.6-6 0-2.5-1.6-4.6-4.2-4.6-1.5 0-2.9.6-4.2 1.9Z'/%3E%3C/g%3E%3C/svg%3E">
+
+  <!-- الخطوط -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style>
+    /* ============ الأساس ============ */
+    html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+    html body{font-family:"IBM Plex Sans Arabic","Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:#0B2545;background:#fff}
+    html[lang="fr"] body{font-family:"Plus Jakarta Sans","IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif}
+    a,button{cursor:pointer}
+    .font-display{font-family:"Plus Jakarta Sans","IBM Plex Sans Arabic",system-ui,sans-serif}
+    .text-gradient{background:linear-gradient(90deg,#1565D8 0%,#3FA9F5 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+    /* ============ ظهور العناصر ============ */
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .75s cubic-bezier(.22,1,.36,1),transform .75s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0ms)}
+    .reveal.is-in{opacity:1;transform:none}
+    .hero-in{opacity:0;transform:translateY(20px);animation:rise .85s cubic-bezier(.22,1,.36,1) forwards;animation-delay:var(--d,0ms)}
+    @keyframes rise{to{opacity:1;transform:none}}
+
+    /* ============ الخلفية الزرقاء ============ */
+    .hero-bg{background:
+      radial-gradient(900px 520px at 88% -8%,rgba(63,169,245,.34),transparent 62%),
+      radial-gradient(760px 520px at 4% 18%,rgba(21,101,216,.20),transparent 60%),
+      linear-gradient(180deg,#E6F2FF 0%,#F4F9FF 52%,#FFFFFF 100%)}
+    .dots{background-image:radial-gradient(rgba(21,101,216,.16) 1px,transparent 1.3px);background-size:26px 26px;-webkit-mask-image:radial-gradient(ellipse at 60% 35%,#000 20%,transparent 72%);mask-image:radial-gradient(ellipse at 60% 35%,#000 20%,transparent 72%)}
+    .orb{position:absolute;border-radius:50%;filter:blur(64px);pointer-events:none;animation:drift 16s ease-in-out infinite alternate}
+    html[dir="ltr"] .hero-bg{background:
+      radial-gradient(900px 520px at 12% -8%,rgba(63,169,245,.34),transparent 62%),
+      radial-gradient(760px 520px at 96% 18%,rgba(21,101,216,.20),transparent 60%),
+      linear-gradient(180deg,#E6F2FF 0%,#F4F9FF 52%,#FFFFFF 100%)}
+    .orb.o1{width:340px;height:340px;top:-120px;inset-inline-start:-80px;background:rgba(63,169,245,.45)}
+    .orb.o2{width:300px;height:300px;bottom:-140px;inset-inline-end:-90px;background:rgba(21,101,216,.28);animation-duration:20s;animation-direction:alternate-reverse}
+    @keyframes drift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-30px,26px,0) scale(1.12)}}
+    .float-a{animation:floaty 6s ease-in-out infinite}
+    .float-b{animation:floaty 7s ease-in-out infinite reverse}
+    @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+
+    /* ============ عناصر الهوية ============ */
+    .logo-mark{position:relative;display:grid;place-items:center;width:2.5rem;height:2.5rem;flex:none;border-radius:.85rem;background:linear-gradient(140deg,#3FA9F5 0%,#1565D8 55%,#0B3F91 100%);box-shadow:0 10px 22px -8px rgba(21,101,216,.7)}
+    @media (min-width:640px){.logo-mark{width:2.75rem;height:2.75rem;border-radius:.9rem}}
+    .logo-mark::after{content:"";position:absolute;top:-5px;inset-inline-end:-5px;width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%233FA9F5' d='M12 2c.7 6 3.3 9.3 10 10-6.7.7-9.3 4-10 10-.7-6-3.3-9.3-10-10 6.7-.7 9.3-4 10-10z'/%3E%3C/svg%3E") center/contain no-repeat;animation:twinkle 3s ease-in-out infinite}
+    @keyframes twinkle{0%,100%{transform:scale(.55) rotate(0deg);opacity:.4}50%{transform:scale(1.1) rotate(20deg);opacity:1}}
+
+    .eyebrow{display:inline-flex;align-items:center;gap:.5rem;border-radius:9999px;background:#E8F2FE;padding:.4rem .95rem;font-size:.85rem;font-weight:600;color:#0F4FB0}
+    .icon-tile{display:grid;place-items:center;width:2.6rem;height:2.6rem;flex:none;border-radius:.85rem;background:#EAF4FF;color:#1565D8}
+    .icon-tile-solid{display:grid;place-items:center;width:2.6rem;height:2.6rem;flex:none;border-radius:.85rem;background:linear-gradient(140deg,#3FA9F5,#1565D8);color:#fff;box-shadow:0 10px 20px -10px rgba(21,101,216,.8)}
+    .icon-tile-glass{display:grid;place-items:center;width:2.6rem;height:2.6rem;flex:none;border-radius:.85rem;background:rgba(255,255,255,.2);color:#fff}
+
+    .sparkle{position:absolute;z-index:2;pointer-events:none;animation:twinkle 3.2s ease-in-out infinite}
+    .sparkle.s1{top:-16px;inset-inline-end:-12px;width:40px;height:40px;fill:#3FA9F5}
+    .sparkle.s2{top:22%;inset-inline-end:-20px;width:22px;height:22px;fill:#1565D8;animation-delay:1.2s}
+    .sparkle.s3{top:46%;inset-inline-start:-18px;width:28px;height:28px;fill:#3FA9F5;animation-delay:2.1s}
+
+    /* ============ الأزرار والبطاقات ============ */
+    .btn{position:relative;overflow:hidden;align-items:center;justify-content:center;gap:.6rem;border-radius:9999px;font-weight:600;transition:transform .25s ease,box-shadow .25s ease,background-color .25s ease,border-color .25s ease}
+    .btn:active{transform:translateY(0) scale(.98)}
+    .btn-primary{background:linear-gradient(135deg,#2B7BFF 0%,#1565D8 55%,#0F4FB0 100%);color:#fff;box-shadow:0 14px 30px -10px rgba(21,101,216,.65)}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 20px 36px -10px rgba(21,101,216,.75)}
+    .btn-primary::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(110deg,transparent 32%,rgba(255,255,255,.32) 50%,transparent 68%);transform:translateX(-130%);transition:transform .75s ease}
+    .btn-primary:hover::after{transform:translateX(130%)}
+    .btn-ghost{background:#fff;color:#0F4FB0;border:1.5px solid #CFE0F5}
+    .btn-ghost:hover{transform:translateY(-2px);border-color:#1565D8;background:#F1F7FE}
+
+    .card{background:#fff;border:1px solid #DDE9F6;border-radius:1.5rem;box-shadow:0 20px 50px -32px rgba(11,37,69,.28);transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s ease,border-color .35s ease}
+    .card:hover{transform:translateY(-4px);border-color:#BFD8F7;box-shadow:0 30px 60px -28px rgba(21,101,216,.38)}
+    .card-blue{background:linear-gradient(140deg,#2B7BFF 0%,#1565D8 55%,#0B3F91 100%);border-color:transparent;color:#fff;box-shadow:0 26px 50px -24px rgba(21,101,216,.7)}
+    .card-blue:hover{border-color:transparent;box-shadow:0 34px 60px -24px rgba(21,101,216,.8)}
+    .card .icon-tile,.card .icon-tile-glass{transition:transform .3s ease,background-color .3s ease}
+    .card:not(.card-blue):hover .icon-tile{background:#DCEBFE}
+    .card-blue:hover .icon-tile-glass{transform:scale(1.06);background:rgba(255,255,255,.3)}
+
+    /* ============ شريط التقدم ============ */
+    #progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:70;transform:scaleX(0);transform-origin:left center;background:linear-gradient(90deg,#3FA9F5,#1565D8);transition:transform .12s linear}
+    html[dir="rtl"] #progress{transform-origin:right center}
+
+    /* ============ التنقل ============ */
+    .nav-link{transition:color .2s ease,background-color .2s ease}
+    .nav-link[aria-current="true"]{color:#1565D8;background:#EEF6FE}
+
+    /* ============ أيقونة Instagram المتحركة ============ */
+    .ig-anim{position:relative;display:grid;place-items:center;width:calc(64px*var(--s,1));height:calc(64px*var(--s,1));border-radius:calc(20px*var(--s,1))}
+    .ig-anim::before{content:"";position:absolute;inset:calc(-4px*var(--s,1));border-radius:calc(24px*var(--s,1));background:conic-gradient(from 0deg,#38BDF8,#2563EB,#8B5CF6,#EC4899,#F97316,#38BDF8);animation:spin 4.5s linear infinite;filter:drop-shadow(0 8px 14px rgba(139,63,228,.35))}
+    .ig-anim::after{content:"";position:absolute;inset:calc(2px*var(--s,1));border-radius:calc(18px*var(--s,1));background:linear-gradient(135deg,#3B6EF6 0%,#8B3FE4 45%,#D62976 78%,#F58529 100%)}
+    .ig-anim svg{position:relative;z-index:1;width:58%;height:58%;color:#fff}
+    @keyframes spin{to{transform:rotate(360deg)}}
+
+    /* ============ أيقونة Google Maps المتحركة ============ */
+    .maps-anim{display:block}
+    .maps-pin{transform-box:fill-box;transform-origin:50% 100%;animation:pin 2.6s ease-in-out infinite}
+    .maps-ripple{transform-box:fill-box;transform-origin:center;animation:ripple 2.6s ease-out infinite}
+    .maps-ripple.r2{animation-delay:.25s}
+    .maps-shadow{transform-box:fill-box;transform-origin:center;animation:shadow 2.6s ease-in-out infinite}
+    @keyframes pin{
+      0%,100%{transform:translateY(0) scale(1,1)}
+      8%{transform:translateY(1px) scale(1.06,.94)}
+      38%{transform:translateY(-13px) scale(.97,1.03)}
+      55%{transform:translateY(0) scale(1.08,.92)}
+      68%{transform:translateY(0) scale(1,1)}
+    }
+    @keyframes ripple{0%,50%{transform:scale(.3);opacity:0}58%{opacity:.9}95%{transform:scale(1.35);opacity:0}100%{opacity:0}}
+    @keyframes shadow{0%,100%{transform:scale(1);opacity:.2}38%{transform:scale(.6);opacity:.1}55%{transform:scale(1.1);opacity:.26}}
+
+    /* ============ أيقونة Facebook ============ */
+    .fb-anim{display:grid;place-items:center;width:64px;height:64px;border-radius:20px;background:linear-gradient(135deg,#2B7BFF,#1565D8);color:#fff;box-shadow:0 12px 24px -12px rgba(21,101,216,.8);transition:transform .3s ease}
+    .fb-anim svg{width:56%;height:56%}
+    .card:hover .fb-anim{transform:scale(1.06) rotate(-4deg)}
+
+    /* ============ الحالة (مفتوح / مغلق) ============ */
+    .status-dot{position:relative;display:inline-block;width:.65rem;height:.65rem;flex:none;border-radius:50%}
+    .status-dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid currentColor;animation:ping 2s cubic-bezier(0,0,.2,1) infinite}
+    .status-dot.is-open{background:#10B981;color:#10B981}
+    .status-dot.is-closed{background:#F43F5E;color:#F43F5E}
+    @keyframes ping{0%{transform:scale(.6);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+
+    /* ============ أوقات العمل ============ */
+    .hours-row{border:1px solid transparent;transition:background-color .3s ease,border-color .3s ease}
+    .hours-row + .hours-row{margin-top:.25rem}
+    .hours-row .today-badge{display:none}
+    .hours-row.is-today{background:#EAF4FF;border-color:#BBD7F8}
+    .hours-row.is-today .today-badge{display:inline-flex}
+
+    /* ============ حقول النموذج ============ */
+    .field{width:100%;border-radius:.9rem;border:1.5px solid #D5E3F3;background:#F8FBFF;padding:.8rem 1rem;font-size:.95rem;color:#0B2545;transition:border-color .2s ease,box-shadow .2s ease,background-color .2s ease}
+    .field:focus{outline:none;border-color:#1565D8;background:#fff;box-shadow:0 0 0 4px rgba(21,101,216,.14)}
+    .field::placeholder{color:#93A4B8}
+
+    /* ============ تقليل الحركة ============ */
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .reveal,.hero-in{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
+      .orb,.float-a,.float-b,.sparkle,.logo-mark::after,.ig-anim::before,.maps-pin,.maps-ripple,.maps-shadow,.status-dot::after{animation:none!important}
+      .maps-ripple{opacity:0}
+    }
+  </style>
+
+  <noscript><style>.reveal,.hero-in{opacity:1!important;transform:none!important;animation:none!important}</style></noscript>
+
+  <!-- بيانات منظّمة لمحركات البحث -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Saadi Dental Clinic",
+    "alternateName": "عيادة طب وجراحة الأسنان",
+    "description": "عيادة طب وجراحة الأسنان — Dr. Saadi",
+    "telephone": "+213668790423",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "طريق خنشلة",
+      "addressLocality": "عين البيضاء (Aïn Beïda)",
+      "addressRegion": "أم البواقي",
+      "addressCountry": "DZ"
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Q9VM%2B2HF%2C+A%C3%AFn+Be%C3%AFda",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "09:00",
+        "closes": "15:00"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body id="top" class="bg-white pb-20 md:pb-0">
+
+  <!-- مكتبة الأيقونات -->
+  <svg width="0" height="0" class="absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-tooth" viewBox="0 0 24 24"><path d="M12 5.4C10.7 4.1 9.3 3.5 7.8 3.5 5.2 3.5 3.6 5.6 3.6 8.1c0 2.3 1 3.9 1.6 6 .5 1.8.8 4 1.2 5.6.3 1 .9 1.5 1.6 1.5.9 0 1.2-.9 1.6-2.3.4-1.4 1-3 2.4-3s2 1.6 2.4 3c.4 1.4.7 2.3 1.6 2.3.7 0 1.3-.5 1.6-1.5.4-1.6.7-3.8 1.2-5.6.6-2.1 1.6-3.7 1.6-6 0-2.5-1.6-4.6-4.2-4.6-1.5 0-2.9.6-4.2 1.9Z"/></symbol>
+      <symbol id="i-tooth-fill" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5.4C10.7 4.1 9.3 3.5 7.8 3.5 5.2 3.5 3.6 5.6 3.6 8.1c0 2.3 1 3.9 1.6 6 .5 1.8.8 4 1.2 5.6.3 1 .9 1.5 1.6 1.5.9 0 1.2-.9 1.6-2.3.4-1.4 1-3 2.4-3s2 1.6 2.4 3c.4 1.4.7 2.3 1.6 2.3.7 0 1.3-.5 1.6-1.5.4-1.6.7-3.8 1.2-5.6.6-2.1 1.6-3.7 1.6-6 0-2.5-1.6-4.6-4.2-4.6-1.5 0-2.9.6-4.2 1.9Z"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-nav" viewBox="0 0 24 24"><path d="M12 3 19.5 20.5 12 17l-7.5 3.5z"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.1" cy="6.9" r="1.15" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.6-1.5h1.6V4.3c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2H7.8v3h2.5V21h3.3z"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 448 512"><path fill="currentColor" stroke="none" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></symbol>
+    </defs>
+  </svg>
+
+  <a href="#home" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:start-3 focus:z-[80] focus:rounded-xl focus:bg-[#1565D8] focus:px-4 focus:py-2 focus:text-white" data-fr="Aller au contenu">تخطي إلى المحتوى</a>
+  <div id="progress" aria-hidden="true"></div>
+
+  <!-- ===================== الشريط العلوي ===================== -->
+  <header class="sticky top-0 z-50 border-b border-[#E3EDF8] bg-white/85 backdrop-blur-md">
+    <div class="mx-auto flex h-20 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+
+      <a href="#home" class="flex items-center gap-3" aria-label="Saadi Dental Clinic">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" class="h-6 w-6 text-white" aria-hidden="true"><use href="#i-tooth-fill"/></svg>
+        </span>
+        <span class="leading-tight">
+          <span class="font-display block text-[15px] font-extrabold tracking-tight text-[#0B2545] sm:text-lg">Saadi Dental Clinic</span>
+          <span class="block text-[11px] text-[#4A6079] sm:text-xs" data-fr="Cabinet dentaire">عيادة طب وجراحة الأسنان</span>
+        </span>
+      </a>
+
+      <nav aria-label="التنقل الرئيسي" class="hidden items-center gap-0.5 lg:flex xl:gap-1">
+        <a href="#home" class="nav-link rounded-full px-3 py-2 text-sm font-medium whitespace-nowrap text-[#334B66] hover:bg-[#EEF6FE] hover:text-[#1565D8] xl:px-3.5" data-fr="Accueil">الرئيسية</a>
+        <a href="#about" class="nav-link rounded-full px-3 py-2 text-sm font-medium whitespace-nowrap text-[#334B66] hover:bg-[#EEF6FE] hover:text-[#1565D8] xl:px-3.5" data-fr="À propos">عن العيادة</a>
+        <a href="#services" class="nav-link rounded-full px-3 py-2 text-sm font-medium whitespace-nowrap text-[#334B66] hover:bg-[#EEF6FE] hover:text-[#1565D8] xl:px-3.5" data-fr="Services">الخدمات</a>
+        <a href="#hours" class="nav-link rounded-full px-3 py-2 text-sm font-medium whitespace-nowrap text-[#334B66] hover:bg-[#EEF6FE] hover:text-[#1565D8] xl:px-3.5" data-fr="Horaires">أوقات العمل</a>
+        <a href="#location" class="nav-link rounded-full px-3 py-2 text-sm font-medium whitespace-nowrap text-[#334B66] hover:bg-[#EEF6FE] hover:text-[#1565D8] xl:px-3.5" data-fr="Localisation">الموقع</a>
+        <a href="#contact" class="nav-link rounded-full px-3 py-2 text-sm font-medium whitespace-nowrap text-[#334B66] hover:bg-[#EEF6FE] hover:text-[#1565D8] xl:px-3.5" data-fr="Contact">تواصل معنا</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button type="button" id="lang-toggle" class="inline-flex h-11 items-center gap-1.5 rounded-xl border border-[#DDE9F6] px-3 text-[#0B2545] transition hover:border-[#1565D8] hover:bg-[#F1F7FE]" aria-label="تغيير اللغة" data-fr-aria="Changer de langue">
+          <svg viewBox="0 0 24 24" class="hidden h-4 w-4 text-[#1565D8] sm:block" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+          <span id="lang-label" class="font-display text-xs font-bold">FR</span>
+        </button>
+
+        <a href="tel:+213668790423" class="btn btn-primary hidden px-3.5 py-2.5 text-sm sm:inline-flex xl:px-5" aria-label="اتصل الآن" data-fr-aria="Appeler">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-phone"/></svg>
+          <span class="hidden xl:inline" data-fr="Appeler">اتصل الآن</span>
+        </a>
+
+        <button type="button" id="menu-btn" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#DDE9F6] text-[#0B2545] lg:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="القائمة" data-fr-aria="Menu">
+          <svg id="menu-open" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg id="menu-close" viewBox="0 0 24 24" class="hidden h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-[#E3EDF8] bg-white lg:hidden">
+      <nav aria-label="قائمة الهاتف" class="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-4">
+        <a href="#home" class="nav-link rounded-xl px-4 py-3 text-base font-medium text-[#334B66]" data-fr="Accueil">الرئيسية</a>
+        <a href="#about" class="nav-link rounded-xl px-4 py-3 text-base font-medium text-[#334B66]" data-fr="À propos">عن العيادة</a>
+        <a href="#services" class="nav-link rounded-xl px-4 py-3 text-base font-medium text-[#334B66]" data-fr="Services">الخدمات</a>
+        <a href="#hours" class="nav-link rounded-xl px-4 py-3 text-base font-medium text-[#334B66]" data-fr="Horaires">أوقات العمل</a>
+        <a href="#location" class="nav-link rounded-xl px-4 py-3 text-base font-medium text-[#334B66]" data-fr="Localisation">الموقع</a>
+        <a href="#contact" class="nav-link rounded-xl px-4 py-3 text-base font-medium text-[#334B66]" data-fr="Contact">تواصل معنا</a>
+      </nav>
+      <div class="px-4 pb-4">
+        <a href="tel:+213668790423" class="btn btn-primary flex w-full py-3.5 text-base">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-phone"/></svg>
+          <span data-fr="Appeler le cabinet">اتصل بالعيادة</span>
+          <span dir="ltr" class="font-display font-bold">0668 79 04 23</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== الترحيب ===================== -->
+    <section id="home" class="hero-bg relative overflow-hidden">
+      <div class="dots pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="orb o1" aria-hidden="true"></div>
+      <div class="orb o2" aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 pt-10 pb-20 sm:px-6 sm:pt-14 sm:pb-28 lg:px-8 lg:pt-20">
+        <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+
+          <!-- النص -->
+          <div class="lg:col-span-7">
+            <div class="hero-in" style="--d:0ms">
+              <span class="eyebrow">
+                <span class="h-2 w-2 animate-pulse rounded-full bg-[#1565D8]"></span>
+                <span data-fr="Bienvenue à votre clinique">مرحباً بكم في عيادتكم</span>
+              </span>
+            </div>
+
+            <h1 class="hero-in font-display mt-5 text-[2.1rem] leading-[1.15] font-extrabold tracking-tight text-[#0B2545] sm:text-5xl xl:text-6xl" style="--d:90ms">
+              <span class="block sm:inline">Saadi</span> <span class="text-gradient block sm:inline">Dental Clinic</span>
+            </h1>
+
+            <p class="hero-in mt-3 text-lg font-semibold text-[#1565D8] sm:text-2xl" style="--d:170ms" data-fr="Cabinet de médecine et chirurgie dentaire">عيادة طب وجراحة الأسنان</p>
+
+            <p class="hero-in mt-4 max-w-xl text-base leading-relaxed text-[#4A6079] sm:text-lg" style="--d:250ms" data-fr="Des soins complets de médecine et chirurgie dentaire pour vous et votre famille, dans un cadre calme et confortable, avec le Dr Saadi.">نقدّم لك ولعائلتك رعاية متكاملة لطب وجراحة الأسنان في بيئة هادئة ومريحة، تحت إشراف Dr. Saadi.</p>
+
+            <div class="hero-in mt-7 flex flex-wrap items-center gap-3" style="--d:330ms">
+              <a href="tel:+213668790423" class="btn btn-primary inline-flex px-6 py-3.5 text-base">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-phone"/></svg>
+                <span data-fr="Appeler le cabinet">اتصل بالعيادة</span>
+                <span dir="ltr" class="font-display hidden text-sm font-bold opacity-95 sm:inline">0668 79 04 23</span>
+              </a>
+              <a data-link="maps" href="https://www.google.com/maps/search/?api=1&query=Q9VM%2B2HF%2C+A%C3%AFn+Be%C3%AFda" target="_blank" rel="noopener" class="btn btn-ghost inline-flex px-6 py-3.5 text-base">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-pin"/></svg>
+                <span data-fr="Voir sur Google Maps">الموقع على الخريطة</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- الصورة -->
+          <div class="hero-in lg:col-span-5" style="--d:220ms">
+            <div class="relative mx-auto max-w-xl lg:max-w-none">
+              <div class="pointer-events-none absolute -inset-6 rounded-[3rem] bg-gradient-to-tr from-[#1565D8]/35 via-[#3FA9F5]/20 to-transparent blur-2xl" aria-hidden="true"></div>
+
+              <svg class="sparkle s1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.7 6 3.3 9.3 10 10-6.7.7-9.3 4-10 10-.7-6-3.3-9.3-10-10 6.7-.7 9.3-4 10-10z"/></svg>
+              <svg class="sparkle s2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.7 6 3.3 9.3 10 10-6.7.7-9.3 4-10 10-.7-6-3.3-9.3-10-10 6.7-.7 9.3-4 10-10z"/></svg>
+              <svg class="sparkle s3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.7 6 3.3 9.3 10 10-6.7.7-9.3 4-10 10-.7-6-3.3-9.3-10-10 6.7-.7 9.3-4 10-10z"/></svg>
+
+              <div class="relative overflow-hidden rounded-[2rem] border-4 border-white bg-[#DCEBFB] shadow-[0_30px_70px_-25px_rgba(11,37,69,.5)]">
+                <img src="https://images.pexels.com/photos/5355863/pexels-photo-5355863.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="عيادة أسنان مجهزة بكرسي علاج حديث" data-fr-alt="Cabinet dentaire équipé d'un fauteuil moderne" class="aspect-[4/3] w-full object-cover" fetchpriority="high" decoding="async">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B2545]/80 via-[#0B2545]/15 to-transparent"></div>
+
+                <div class="absolute inset-x-4 bottom-4 flex items-end justify-between gap-3 sm:inset-x-6 sm:bottom-6">
+                  <div class="text-white">
+                    <p class="font-display text-lg leading-tight font-extrabold sm:text-xl">Dr. Saadi</p>
+                    <p class="mt-0.5 text-xs text-white/85 sm:text-sm" data-fr="Dentiste · Chirurgie dentaire">طبيبة أسنان · Dentiste</p>
+                  </div>
+                  <div class="float-b flex items-center gap-2">
+                    <a data-link="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" class="inline-flex rounded-2xl bg-white p-1.5 shadow-lg transition hover:scale-105">
+                      <span class="ig-anim" style="--s:.75">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-instagram"/></svg>
+                      </span>
+                    </a>
+                    <a data-link="maps" href="https://www.google.com/maps/search/?api=1&query=Q9VM%2B2HF%2C+A%C3%AFn+Be%C3%AFda" target="_blank" rel="noopener" aria-label="Google Maps" class="inline-flex rounded-2xl bg-white p-1.5 shadow-lg transition hover:scale-105">
+                      <svg class="maps-anim h-12 w-12" viewBox="0 0 64 64" aria-hidden="true">
+                        <rect width="64" height="64" rx="18" fill="#E8F2FE"/>
+                        <path d="M-4 46 68 30M-4 22 68 14M24-4 30 68M48-4 42 68" stroke="#fff" stroke-width="5" fill="none"/>
+                        <ellipse class="maps-shadow" cx="32" cy="47" rx="9" ry="3" fill="#0B3F91" opacity=".2"/>
+                        <ellipse class="maps-ripple" cx="32" cy="47" rx="12" ry="4.5" fill="none" stroke="#1565D8" stroke-width="2" opacity="0"/>
+                        <ellipse class="maps-ripple r2" cx="32" cy="47" rx="12" ry="4.5" fill="none" stroke="#3FA9F5" stroke-width="2" opacity="0"/>
+                        <g class="maps-pin">
+                          <path d="M32 8c-7.2 0-13 5.7-13 12.8C19 30.6 32 46 32 46s13-15.4 13-25.2C45 13.7 39.2 8 32 8z" fill="#1565D8"/>
+                          <circle cx="32" cy="20.8" r="5" fill="#fff"/>
+                        </g>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <a href="#hours" class="float-a absolute top-4 start-3 flex items-center gap-2.5 rounded-full border border-[#DDE9F6] bg-white/95 px-3.5 py-2 shadow-lg backdrop-blur sm:-start-5">
+                <span id="hero-status-dot" class="status-dot is-closed"></span>
+                <span id="hero-status-text" class="text-xs font-semibold text-[#0B2545]" aria-live="polite"></span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== معلومات سريعة ===================== -->
+    <section aria-label="معلومات سريعة" class="relative z-10 mx-auto -mt-8 max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="reveal grid gap-3 rounded-[1.75rem] border border-[#DDE9F6] bg-white p-4 shadow-[0_25px_60px_-25px_rgba(11,37,69,.3)] sm:grid-cols-2 sm:gap-4 sm:p-6 lg:grid-cols-4 lg:gap-6">
+
+        <a href="tel:+213668790423" class="flex items-center gap-3.5 rounded-2xl p-2 transition hover:bg-[#F4F9FF]">
+          <span class="icon-tile-solid">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-phone"/></svg>
+          </span>
+          <span class="min-w-0">
+            <span class="font-display block text-[15px] font-bold text-[#0B2545] sm:text-base"><span dir="ltr" class="inline-block">0668 79 04 23</span></span>
+            <span class="block text-xs text-[#4A6079]" data-fr="Rendez-vous et renseignements">للحجز والاستفسار</span>
+          </span>
+        </a>
+
+        <a data-link="maps" href="https://www.google.com/maps/search/?api=1&query=Q9VM%2B2HF%2C+A%C3%AFn+Be%C3%AFda" target="_blank" rel="noopener" class="flex items-center gap-3.5 rounded-2xl p-2 transition hover:bg-[#F4F9FF]">
+          <span class="icon-tile">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-pin"/></svg>
+          </span>
+          <span class="min-w-0">
+            <span class="block text-[15px] font-bold text-[#0B2545] sm:text-base" data-fr="Route de Khenchela">طريق خنشلة</span>
+            <span class="block text-xs text-[#4A6079]" data-fr="Aïn Beïda, Oum El Bouaghi">عين البيضاء، أم البواقي</span>
+          </span>
+        </a>
+
+        <a href="#hours" class="flex items-center gap-3.5 rounded-2xl p-2 transition hover:bg-[#F4F9FF]">
+          <span class="icon-tile">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-clock"/></svg>
+          </span>
+          <span class="min-w-0">
+            <span class="font-display block text-[15px] font-bold text-[#0B2545] sm:text-base"><span dir="ltr" class="inline-block">09:00 – 15:00</span></span>
+            <span class="block text-xs text-[#4A6079]" data-fr="Samedi – jeudi · Vendredi fermé">السبت – الخميس · الجمعة مغلق</span>
+          </span>
+        </a>
+
+        <a href="#about" class="flex items-center gap-3.5 rounded-2xl p-2 transition hover:bg-[#F4F9FF]">
+          <span class="icon-tile">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-tooth"/></svg>
+          </span>
+          <span class="min-w-0">
+            <span class="font-display block text-[15px] font-bold text-[#0B2545] sm:text-base">Dr. Saadi</span>
+            <span class="block text-xs text-[#4A6079]" data-fr="Dentiste">طبيبة أسنان</span>
+          </span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ===================== عن العيادة ===================== -->
+    <section id="about" class="relative overflow-hidden bg-white py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+
+          <div class="reveal lg:col-span-5">
+            <div class="relative mx-auto max-w-md pb-0 sm:pb-8">
+              <div class="pointer-events-none absolute -inset-4 rounded-[2.5rem] bg-gradient-to-bl from-[#3FA9F5]/25 via-[#1565D8]/10 to-transparent blur-2xl" aria-hidden="true"></div>
+              <div class="relative overflow-hidden rounded-[2rem] border-4 border-white bg-[#DCEBFB] shadow-[0_28px_60px_-28px_rgba(11,37,69,.45)]">
+                <img src="https://images.pexels.com/photos/6502746/pexels-photo-6502746.jpeg?auto=compress&cs=tinysrgb&fit=crop&dpr=2&h=650&w=940" alt="أدوات طب الأسنان المعقمة" data-fr-alt="Instruments dentaires stériles" class="aspect-[4/3] w-full object-cover" loading="lazy" decoding="async">
+              </div>
+              <div class="relative mt-4 flex items-center gap-3.5 rounded-2xl border border-[#DDE9F6] bg-white p-4 shadow-xl sm:absolute sm:-bottom-2 sm:start-6 sm:mt-0">
+                <span class="logo-mark">
+                  <svg viewBox="0 0 24 24" class="h-6 w-6 text-white" aria-hidden="true"><use href="#i-tooth-fill"/></svg>
+                </span>
+                <div>
+                  <p class="font-display font-bold text-[#0B2545]">Dr. Saadi</p>
+                  <p class="text-xs font-medium text-[#1565D8]" data-fr="Dentiste · Cabinet de chirurgie dentaire">طبيبة أسنان · Dentiste</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal lg:col-span-7">
+            <span class="eyebrow">
+              <span class="h-1.5 w-1.5 rounded-full bg-[#1565D8]"></span>
+              <span data-fr="À propos du cabinet">عن العيادة</span>
+            </span>
+            <h2 class="mt-4 text-3xl leading-snug font-bold text-[#0B2545] sm:text-4xl" data-fr="Des soins personnalisés pour votre sourire">رعاية شخصية لابتسامتك، في بيئة هادئة ومريحة</h2>
+            <p class="mt-4 text-base leading-relaxed text-[#4A6079] sm:text-lg" data-fr="Le cabinet Saadi Dental Clinic accueille ses patients route de Khenchela à Aïn Beïda et propose des soins de médecine et chirurgie dentaire dans une atmosphère calme, attentive au confort du patient. Chaque étape du traitement est expliquée clairement, pour vous rassurer dès la première visite.">تستقبل عيادة Saadi Dental Clinic مرضاها في طريق خنشلة بعين البيضاء، وتقدّم خدمات طب وجراحة الأسنان في أجواء هادئة تراعي راحة المريض. نحرص على شرح كل خطوة من خطوات العلاج بوضوح، لنمنحك الثقة والاطمئنان منذ الزيارة الأولى.</p>
+
+            <ul class="mt-7 grid gap-3 sm:grid-cols-3">
+              <li class="rounded-2xl border border-[#E3EDF8] bg-[#F7FBFF] p-4">
+                <span class="icon-tile">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7-4.4-7-10a4 4 0 0 1 7-2.6 4 4 0 0 1 7 2.6c0 5.6-7 10-7 10z"/></svg>
+                </span>
+                <h3 class="mt-3 text-sm font-bold text-[#0B2545]" data-fr="Cadre calme et confortable">بيئة هادئة ومريحة</h3>
+                <p class="mt-1 text-xs leading-relaxed text-[#4A6079]" data-fr="Un cabinet pensé pour le bien-être des patients.">عيادة مجهزة لاستقبال المرضى في أحسن الظروف.</p>
+              </li>
+              <li class="rounded-2xl border border-[#E3EDF8] bg-[#F7FBFF] p-4">
+                <span class="icon-tile">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 5 6v5.5c0 4.4 3 7.6 7 9 4-1.4 7-4.6 7-9V6z"/><path d="M9 12l2.2 2.2L15.2 10"/></svg>
+                </span>
+                <h3 class="mt-3 text-sm font-bold text-[#0B2545]" data-fr="Hygiène et stérilisation">عناية بالتعقيم والنظافة</h3>
+                <p class="mt-1 text-xs leading-relaxed text-[#4A6079]" data-fr="Application rigoureuse des règles d'hygiène.">تطبيق صارم لقواعد النظافة والتعقيم.</p>
+              </li>
+              <li class="rounded-2xl border border-[#E3EDF8] bg-[#F7FBFF] p-4">
+                <span class="icon-tile">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 3.5V16A2.5 2.5 0 0 1 4 13.5z"/><path d="M8 8.5h8M8 11.5h5"/></svg>
+                </span>
+                <h3 class="mt-3 text-sm font-bold text-[#0B2545]" data-fr="Explications claires">شرح واضح للعلاج</h3>
+                <p class="mt-1 text-xs leading-relaxed text-[#4A6079]" data-fr="Les options de soins sont présentées avant tout traitement.">نوضّح لك الخيارات المتاحة قبل البدء بالعلاج.</p>
+              </li>
+            </ul>
+
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="tel:+213668790423" class="btn btn-primary inline-flex px-6 py-3 text-sm sm:text-base">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-phone"/></svg>
+                <span data-fr="Prendre rendez-vous">احجز موعدك</span>
+              </a>
+              <a href="#hours" class="btn btn-ghost inline-flex px-6 py-3 text-sm sm:text-base">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-clock"/></svg>
+                <span data-fr="Voir les horaires">أوقات العمل</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== الخدمات ===================== -->
+    <section id="services" class="relative overflow-hidden bg-[#F1F7FE] py-16 sm:py-24">
+      <div class="pointer-events-none absolute -top-28 start-1/2 h-80 w-80 -translate-x-1/2 rounded-full bg-[#3FA9F5]/20 blur-3xl" aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-2xl text-center">
+          <span class="eyebrow">
+            <span class="h-1.5 w-1.5 rounded-full bg-[#1565D8]"></span>
+            <span data-fr="Nos services">خدماتنا</span>
+          </span>
+          <h2 class="mt-4 text-3xl leading-snug font-bold text-[#0B2545] sm:text-4xl" data-fr="Des soins complets pour vos dents">رعاية متكاملة لأسنانك</h2>
+          <p class="mt-3 text-base leading-relaxed text-[#4A6079]" data-fr="Un ensemble de soins de médecine et chirurgie dentaire, avec une attention particulière à votre confort à chaque visite.">نقدّم مجموعة من الخدمات في طب وجراحة الأسنان، مع الحرص على راحتك في كل زيارة.</p>
+        </div>
+
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:mt-12 lg:grid-cols-3">
+
+          <article class="card reveal p-6" style="--d:0ms">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.2 15.2 20.5 20.5M10.5 7.8v5.4M7.8 10.5h5.4"/></svg>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-[#0B2545]" data-fr="Bilan et consultation">فحص واستشارة</h3>
+            <p class="mt-2 text-sm leading-relaxed text-[#4A6079]" data-fr="Examen complet des dents et des gencives, puis discussion des options adaptées à votre cas.">فحص شامل للأسنان واللثة ومناقشة الخيارات المناسبة لحالتك.</p>
+          </article>
+
+          <article class="card reveal p-6" style="--d:70ms">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.4C10.7 4.1 9.3 3.5 7.8 3.5 5.2 3.5 3.6 5.6 3.6 8.1c0 2.3 1 3.9 1.6 6 .5 1.8.8 4 1.2 5.6.3 1 .9 1.5 1.6 1.5.9 0 1.2-.9 1.6-2.3.4-1.4 1-3 2.4-3s2 1.6 2.4 3c.4 1.4.7 2.3 1.6 2.3.7 0 1.3-.5 1.6-1.5.4-1.6.7-3.8 1.2-5.6.6-2.1 1.6-3.7 1.6-6 0-2.5-1.6-4.6-4.2-4.6-1.5 0-2.9.6-4.2 1.9Z"/><path d="M15.6 7.2c.5-.5 1.2-.5 1.7 0s.5 1.2 0 1.7l-2.2 2.2-1.7-1.7z" fill="currentColor"/></svg>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-[#0B2545]" data-fr="Soins des caries">علاج التسوس والحشوات</h3>
+            <p class="mt-2 text-sm leading-relaxed text-[#4A6079]" data-fr="Traitement des caries et restauration de la dent pour préserver sa santé et sa fonction.">إزالة التسوس وترميم السن للحفاظ على صحته ووظيفته.</p>
+          </article>
+
+          <article class="card reveal p-6" style="--d:140ms">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3c.5 4.6 2.4 6.5 7 7-4.6.5-6.5 2.4-7 7-.5-4.6-2.4-6.5-7-7 4.6-.5 6.5-2.4 7-7z"/><path d="M18.5 14.5c.25 2 .95 2.7 3 3-2.05.3-2.75 1-3 3-.25-2-.95-2.7-3-3 2.05-.3 2.75-1 3-3z"/><path d="M5 15.5c.15 1.2.6 1.65 1.8 1.8-1.2.15-1.65.6-1.8 1.8-.15-1.2-.6-1.65-1.8-1.8 1.2-.15 1.65-.6 1.8-1.8z"/></svg>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-[#0B2545]" data-fr="Détartrage et prévention">تنظيف الأسنان والوقاية</h3>
+            <p class="mt-2 text-sm leading-relaxed text-[#4A6079]" data-fr="Détartrage, polissage et conseils d'hygiène pour l'entretien quotidien.">إزالة الجير وتلميع الأسنان ونصائح للعناية اليومية.</p>
+          </article>
+
+          <article class="card reveal p-6" style="--d:210ms">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(-2.6 1) scale(.86)"><path d="M12 5.4C10.7 4.1 9.3 3.5 7.8 3.5 5.2 3.5 3.6 5.6 3.6 8.1c0 2.3 1 3.9 1.6 6 .5 1.8.8 4 1.2 5.6.3 1 .9 1.5 1.6 1.5.9 0 1.2-.9 1.6-2.3.4-1.4 1-3 2.4-3s2 1.6 2.4 3c.4 1.4.7 2.3 1.6 2.3.7 0 1.3-.5 1.6-1.5.4-1.6.7-3.8 1.2-5.6.6-2.1 1.6-3.7 1.6-6 0-2.5-1.6-4.6-4.2-4.6-1.5 0-2.9.6-4.2 1.9Z"/></g><path d="M19.5 15V4.5M19.5 4.5 16.5 7.5M19.5 4.5l3 3"/></svg>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-[#0B2545]" data-fr="Chirurgie bucco-dentaire">جراحة الفم والخلع</h3>
+            <p class="mt-2 text-sm leading-relaxed text-[#4A6079]" data-fr="Extractions et actes de chirurgie bucco-dentaire simples, réalisés avec soin.">خلع الأسنان وإجراءات جراحة الفم البسيطة بعناية.</p>
+          </article>
+
+          <article class="card reveal p-6" style="--d:280ms">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.4C10.7 4.1 9.3 3.5 7.8 3.5 5.2 3.5 3.6 5.6 3.6 8.1c0 2.3 1 3.9 1.6 6 .5 1.8.8 4 1.2 5.6.3 1 .9 1.5 1.6 1.5.9 0 1.2-.9 1.6-2.3.4-1.4 1-3 2.4-3s2 1.6 2.4 3c.4 1.4.7 2.3 1.6 2.3.7 0 1.3-.5 1.6-1.5.4-1.6.7-3.8 1.2-5.6.6-2.1 1.6-3.7 1.6-6 0-2.5-1.6-4.6-4.2-4.6-1.5 0-2.9.6-4.2 1.9Z"/><path d="M8.3 13v4.5M15.7 13v4.5M8.3 13c0-1.5 1.6-2.4 3.7-2.4s3.7.9 3.7 2.4"/></svg>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-[#0B2545]" data-fr="Traitement endodontique">علاج عصب السن</h3>
+            <p class="mt-2 text-sm leading-relaxed text-[#4A6079]" data-fr="Traitement des infections de la pulpe afin de préserver la dent naturelle.">معالجة التهابات العصب للحفاظ على السن الطبيعي.</p>
+          </article>
+
+          <article class="card reveal p-6" style="--d:350ms">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5 8 12l4-6.5 4 6.5 4.5-3.5V17a2.5 2.5 0 0 1-2.5 2.5H6A2.5 2.5 0 0 1 3.5 17z"/><path d="M3.5 14.5h17"/></svg>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-[#0B2545]" data-fr="Prothèses et esthétique">تركيبات وتجميل الأسنان</h3>
+            <p class="mt-2 text-sm leading-relaxed text-[#4A6079]" data-fr="Couronnes, prothèses fixes ou amovibles et éclaircissement pour améliorer le sourire.">تيجان وتركيبات ثابتة أو متحركة، وتبييض لتحسين الابتسامة.</p>
+          </article>
+
+        </div>
+
+        <p class="reveal mt-8 text-center text-sm text-[#4A6079]" data-fr="Pour toute question sur un soin particulier, n'hésitez pas à appeler le cabinet.">للاستفسار عن خدمة معيّنة، يسعدنا تواصلك مع العيادة هاتفياً.</p>
+      </div>
+    </section>
+
+    <!-- ===================== أوقات العمل ===================== -->
+    <section id="hours" class="relative overflow-hidden bg-gradient-to-br from-[#0A3A86] via-[#1565D8] to-[#2E8BEE] py-16 text-white sm:py-24">
+      <div class="pointer-events-none absolute -top-24 -end-24 h-80 w-80 rounded-full bg-white/10 blur-3xl" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-28 -start-24 h-96 w-96 rounded-full bg-[#3FA9F5]/30 blur-3xl" aria-hidden="true"></div>
+      <svg class="pointer-events-none absolute end-0 bottom-0 h-[420px] w-[420px] translate-x-1/4 translate-y-1/4 text-white/5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tooth-fill"/></svg>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+
+          <div class="reveal lg:col-span-6">
+            <span class="inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm font-semibold text-white">
+              <span class="h-1.5 w-1.5 rounded-full bg-white"></span>
+              <span data-fr="Horaires d'ouverture">أوقات العمل</span>
+            </span>
+            <h2 class="mt-4 text-3xl leading-snug font-bold sm:text-4xl" data-fr="Nous vous accueillons du samedi au jeudi">نستقبلكم من السبت إلى الخميس</h2>
+            <p class="mt-3 max-w-lg text-base leading-relaxed text-blue-100" data-fr="De 09h00 à 15h00. Le vendredi, le cabinet est fermé.">من الساعة 09:00 صباحاً إلى الساعة 15:00 بعد الظهر. يوم الجمعة مغلق.</p>
+
+            <div class="mt-7 max-w-md rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur sm:p-5" aria-live="polite">
+              <div class="flex items-center gap-3">
+                <span id="status-dot" class="status-dot is-closed"></span>
+                <p id="status-title" class="text-lg font-bold"></p>
+              </div>
+              <p id="status-sub" class="mt-1.5 text-sm text-blue-100"></p>
+            </div>
+
+            <div class="mt-7 flex flex-wrap gap-3">
+              <a href="tel:+213668790423" class="btn inline-flex bg-white px-6 py-3 text-sm text-[#0F4FB0] shadow-lg shadow-blue-950/20 transition hover:-translate-y-0.5 hover:bg-blue-50 sm:text-base">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-phone"/></svg>
+                <span data-fr="Appeler le cabinet">اتصل بالعيادة</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal lg:col-span-6">
+            <div class="rounded-[2rem] bg-white p-4 text-[#0B2545] shadow-2xl sm:p-6">
+              <ul id="hours-list">
+                <li data-day="6" class="hours-row flex items-center justify-between gap-4 rounded-xl px-4 py-3">
+                  <span class="flex items-center gap-2.5">
+                    <span class="font-medium" data-fr="Samedi">السبت</span>
+                    <span class="today-badge rounded-full bg-[#1565D8] px-2.5 py-0.5 text-[11px] font-semibold text-white" data-fr="Aujourd'hui">اليوم</span>
+                  </span>
+                  <span dir="ltr" class="font-display font-semibold">09:00 – 15:00</span>
+                </li>
+                <li data-day="0" class="hours-row flex items-center justify-between gap-4 rounded-xl px-4 py-3">
+                  <span class="flex items-center gap-2.5">
+                    <span class="font-medium" data-fr="Dimanche">الأحد</span>
+                    <span class="today-badge rounded-full bg-[#1565D8] px-2.5 py-0.5 text-[11px] font-semibold text-white" data-fr="Aujourd'hui">اليوم</span>
+                  </span>
+                  <span dir="ltr" class="font-display font-semibold">09:00 – 15:00</span>
+                </li>
+                <li data-day="1" class="hours-row flex items-center justify-between gap-4 rounded-xl px-4 py-3">
+                  <span class="flex items-center gap-2.5">
+                    <span class="font-medium" data-fr="Lundi">الإثنين</span>
+                    <span class="today-badge rounded-full bg-[#1565D8] px-2.5 py-0.5 text-[11px] font-semibold text-white" data-fr="Aujourd'hui">اليوم</span>
+                  </span>
+                  <span dir="ltr" class="font-display font-semibold">09:00 – 15:00</span>
+                </li>
+                <li data-day="2" class="hours-row flex items-center justify-between gap-4 rounded-xl px-4 py-3">
+                  <span class="flex items-center gap-2.5">
+                    <span class="font-medium" data-fr="Mardi">الثلاثاء</span>
+                    <span class="today-badge rounded-full bg-[#1565D8] px-2.5 py-0.5 text-[11px] font-semibold text-white" data-fr="Aujourd'hui">اليوم</span>
+                  </span>
+                  <span dir="ltr" class="font-display font-semibold">09:00 – 15:00</span>
+                </li>
+                <li data-day="3" class="hours-row flex items-center justify-between gap-4 rounded-xl px-4 py-3">
+                  <span class="flex items-center gap-2.5">
+                    <span class="font-medium" data-fr="Mercredi">الأربعاء</span>
+                    <span class="today-badge rounded-full bg-[#1565D8] px-2.5 py-0.5 text-[11px] font-semibold text-white" data-fr="Aujourd'hui">اليوم</span>
+                  </span>
+                  <span dir="ltr" class="font-display font-semibold">09:00 – 15:00</span>
+                </li>
+                <li data-day="4" class="hours-row flex items-center justify-between gap-4 rounded-xl px-4 py-3">
+                  <span class="flex items-center gap-2.5">
+                    <span class="font-medium" data-fr="Jeudi">الخميس</span>
+                    <span class="today-badge rounded-full bg-[#1565D8] px-2.5 py-0.5 text-[11px] font-semibold text-white" data-fr="Aujourd'hui">اليوم</span>
+                  </span>
+                  <span dir="ltr" class="font-display font-semibold">09:00 – 15:00</span>
+                </li>
+                <li data-day="5" class="hours-row flex items-center justify-between gap-4 rounded-xl px-4 py-3">
+                  <span class="flex items-center gap-2.5">
+                    <span class="font-medium" data-fr="Vendredi">الجمعة</span>
+                    <span class="today-badge rounded-full bg-[#1565D8] px-2.5 py-0.5 text-[11px] font-semibold text-white" data-fr="Aujourd'hui">اليوم</span>
+                  </span>
+                  <span class="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-500" data-fr="Fermé">مغلق</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== الموقع ===================== -->
+    <section id="location" class="bg-white py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal max-w-2xl">
+          <span class="eyebrow">
+            <span class="h-1.5 w-1.5 rounded-full bg-[#1565D8]"></span>
+            <span data-fr="Localisation">الموقع</span>
+          </span>
+          <h2 class="mt-4 text-3xl leading-snug font-bold text-[#0B2545] sm:text-4xl" data-fr="Nous vous accueillons au cabinet">يسعدنا استقبالكم في عيادتنا</h2>
+          <p class="mt-3 text-base leading-relaxed text-[#4A6079]" data-fr="Route de Khenchela, Aïn Beïda, wilaya d'Oum El Bouaghi.">طريق خنشلة، عين البيضاء، ولاية أم البواقي.</p>
+        </div>
+
+        <div class="mt-10 grid gap-6 lg:grid-cols-12 lg:gap-8">
+          <div class="reveal lg:col-span-8">
+            <div class="h-[340px] overflow-hidden rounded-[1.75rem] border border-[#DDE9F6] bg-[#EAF3FC] shadow-lg sm:h-[440px]">
+              <iframe
+                title="موقع العيادة على الخريطة"
+                data-fr-aria="Localisation du cabinet sur la carte"
+                aria-label="موقع العيادة على الخريطة"
+                src="https://maps.google.com/maps?q=Q9VM%2B2HF,+A%C3%AFn+Be%C3%AFda&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                class="h-full w-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen></iframe>
+            </div>
+          </div>
+
+          <div class="reveal lg:col-span-4">
+            <div class="card flex h-full flex-col p-6 sm:p-7">
+              <ul class="space-y-5">
+                <li class="flex gap-3.5">
+                  <span class="icon-tile">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-pin"/></svg>
+                  </span>
+                  <div class="min-w-0">
+                    <p class="text-xs text-[#4A6079]" data-fr="Adresse">العنوان</p>
+                    <p class="mt-0.5 font-medium" data-fr="Route de Khenchela, Aïn Beïda, wilaya d'Oum El Bouaghi">طريق خنشلة، عين البيضاء، ولاية أم البواقي</p>
+                  </div>
+                </li>
+                <li class="flex gap-3.5">
+                  <span class="icon-tile">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-phone"/></svg>
+                  </span>
+                  <div class="min-w-0">
+                    <p class="text-xs text-[#4A6079]" data-fr="Téléphone">الهاتف</p>
+                    <a href="tel:+213668790423" class="font-display mt-0.5 block font-bold text-[#1565D8] hover:underline"><span dir="ltr" class="inline-block">0668 79 04 23</span></a>
+                  </div>
+                </li>
+                <li class="flex gap-3.5">
+                  <span class="icon-tile">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-nav"/></svg>
+                  </span>
+                  <div class="min-w-0">
+                    <p class="text-xs text-[#4A6079]" data-fr="Code Plus">الرمز الجغرافي</p>
+                    <p class="font-display mt-0.5 font-semibold"><span dir="ltr" class="inline-block">Q9VM+2HF, Aïn Beïda</span></p>
+                    <button type="button" id="copy-code" data-code="Q9VM+2HF, Aïn Beïda" class="mt-1.5 inline-flex items-center gap-1.5 rounded-lg border border-[#DDE9F6] px-2.5 py-1 text-xs font-medium text-[#0F4FB0] transition hover:border-[#1565D8] hover:bg-[#F1F7FE]">
+                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-copy"/></svg>
+                      <span id="copy-label">نسخ</span>
+                    </button>
+                  </div>
+                </li>
+                <li class="flex gap-3.5">
+                  <span class="icon-tile">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-clock"/></svg>
+                  </span>
+                  <div class="min-w-0">
+                    <p class="text-xs text-[#4A6079]" data-fr="Horaires">أوقات العمل</p>
+                    <p class="mt-0.5 font-medium" data-fr="Samedi – jeudi : 09:00–15:00">السبت – الخميس: 09:00–15:00</p>
+                    <p class="text-sm text-[#4A6079]" data-fr="Vendredi : fermé">الجمعة: مغلق</p>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="mt-auto flex flex-col gap-3 pt-6">
+                <a data-link="maps" href="https://www.google.com/maps/search/?api=1&query=Q9VM%2B2HF%2C+A%C3%AFn+Be%C3%AFda" target="_blank" rel="noopener" class="btn btn-primary flex py-3.5 text-sm sm:text-base">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-nav"/></svg>
+                  <span data-fr="Ouvrir dans Google Maps">افتح في Google Maps</span>
+                </a>
+                <a href="tel:+213668790423" class="btn btn-ghost flex py-3.5 text-sm sm:text-base">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-phone"/></svg>
+                  <span data-fr="Appeler">اتصل</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== تواصل معنا ===================== -->
+    <section id="contact" class="relative overflow-hidden bg-[#F1F7FE] py-16 sm:py-24">
+      <div class="pointer-events-none absolute -top-24 -end-24 h-80 w-80 rounded-full bg-[#1565D8]/15 blur-3xl" aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal max-w-2xl">
+          <span class="eyebrow">
+            <span class="h-1.5 w-1.5 rounded-full bg-[#1565D8]"></span>
+            <span data-fr="Contact">تواصل معنا</span>
+          </span>
+          <h2 class="mt-4 text-3xl leading-snug font-bold text-[#0B2545] sm:text-4xl" data-fr="Contacter le cabinet">تواصل مع العيادة</h2>
+          <p class="mt-3 text-base leading-relaxed text-[#4A6079]" data-fr="Pour un rendez-vous ou un renseignement, appelez-nous ou suivez-nous sur nos pages.">للحجز أو الاستفسار، اتصل بنا أو تابعنا على صفحاتنا.</p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-4">
+
+          <!-- الهاتف -->
+          <a href="tel:+213668790423" class="card card-blue reveal col-span-2 flex flex-col p-5 sm:col-span-1 sm:p-6">
+            <span class="icon-tile-glass">
+              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-phone"/></svg>
+            </span>
+            <h3 class="mt-5 text-base font-bold sm:text-lg" data-fr="Appeler le cabinet">اتصل بالعيادة</h3>
+            <p class="font-display mt-1 text-lg font-extrabold whitespace-nowrap sm:text-xl"><span dir="ltr" class="inline-block">0668 79 04 23</span></p>
+            <p class="mt-1 text-sm text-blue-100" data-fr="Rendez-vous et renseignements">للحجز والاستفسار</p>
+          </a>
+
+          <!-- Instagram (أيقونة متحركة) -->
+          <a data-link="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" class="card reveal group flex flex-col p-5 sm:p-6" style="--d:70ms">
+            <span class="ig-anim self-start">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-instagram"/></svg>
+            </span>
+            <h3 class="font-display mt-5 text-base font-bold text-[#0B2545] sm:text-lg">Instagram</h3>
+            <p class="mt-1 text-sm text-[#4A6079]" data-fr="Suivez nos dernières publications">تابعنا لمتابعة آخر الأخبار</p>
+            <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1565D8]">
+              <span data-fr="Visiter">زيارة الصفحة</span>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-1 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </span>
+          </a>
+
+          <!-- Google Maps (أيقونة متحركة) -->
+          <a data-link="maps" href="https://www.google.com/maps/search/?api=1&query=Q9VM%2B2HF%2C+A%C3%AFn+Be%C3%AFda" target="_blank" rel="noopener" class="card reveal group flex flex-col p-5 sm:p-6" style="--d:140ms">
+            <svg class="maps-anim h-16 w-16 self-start" viewBox="0 0 64 64" aria-hidden="true">
+              <rect width="64" height="64" rx="18" fill="#E8F2FE"/>
+              <path d="M-4 46 68 30M-4 22 68 14M24-4 30 68M48-4 42 68" stroke="#fff" stroke-width="5" fill="none"/>
+              <ellipse class="maps-shadow" cx="32" cy="47" rx="9" ry="3" fill="#0B3F91" opacity=".2"/>
+              <ellipse class="maps-ripple" cx="32" cy="47" rx="12" ry="4.5" fill="none" stroke="#1565D8" stroke-width="2" opacity="0"/>
+              <ellipse class="maps-ripple r2" cx="32" cy="47" rx="12" ry="4.5" fill="none" stroke="#3FA9F5" stroke-width="2" opacity="0"/>
+              <g class="maps-pin">
+                <path d="M32 8c-7.2 0-13 5.7-13 12.8C19 30.6 32 46 32 46s13-15.4 13-25.2C45 13.7 39.2 8 32 8z" fill="#1565D8"/>
+                <circle cx="32" cy="20.8" r="5" fill="#fff"/>
+              </g>
+            </svg>
+            <h3 class="font-display mt-5 text-base font-bold text-[#0B2545] sm:text-lg">Google Maps</h3>
+            <p class="mt-1 text-sm text-[#4A6079]" data-fr="Route de Khenchela, Aïn Beïda">طريق خنشلة، عين البيضاء</p>
+            <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1565D8]">
+              <span data-fr="Itinéraire">الاتجاهات</span>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-1 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </span>
+          </a>
+
+          <!-- Facebook -->
+          <a data-link="facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" class="card reveal group flex flex-col p-5 sm:p-6" style="--d:210ms">
+            <span class="fb-anim self-start">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-facebook"/></svg>
+            </span>
+            <h3 class="font-display mt-5 text-base font-bold text-[#0B2545] sm:text-lg">Facebook</h3>
+            <p class="mt-1 text-sm text-[#4A6079]" data-fr="Suivez notre page Facebook">تابع صفحتنا على Facebook</p>
+            <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1565D8]">
+              <span data-fr="Visiter">زيارة الصفحة</span>
+              <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-1 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </span>
+          </a>
+
+        </div>
+
+        <!-- طلب موعد -->
+        <div class="card reveal mt-8 p-6 sm:p-8 lg:mt-10 lg:p-10">
+          <div class="grid items-center gap-8 lg:grid-cols-12">
+            <div class="lg:col-span-5">
+              <span class="eyebrow">
+                <span class="h-1.5 w-1.5 rounded-full bg-[#1565D8]"></span>
+                <span data-fr="Demande de rendez-vous">طلب موعد</span>
+              </span>
+              <h3 class="mt-4 text-2xl font-bold text-[#0B2545] sm:text-3xl" data-fr="Prendre rendez-vous en ligne">احجز موعدك بسهولة</h3>
+              <p class="mt-3 text-sm leading-relaxed text-[#4A6079] sm:text-base" data-fr="Remplissez le formulaire : une conversation WhatsApp s'ouvrira avec le cabinet pour confirmer le rendez-vous.">املأ البيانات التالية، وسيتم فتح محادثة WhatsApp مع العيادة لتأكيد الموعد.</p>
+              <p class="mt-4 text-sm text-[#4A6079]"><span data-fr="Vous préférez appeler ? Le cabinet est joignable au">تفضّل الاتصال؟ العيادة في خدمتك على الرقم</span> <span dir="ltr" class="font-display inline-block font-bold text-[#0B2545]">0668 79 04 23</span>.</p>
+            </div>
+
+            <form id="booking-form" class="grid gap-4 sm:grid-cols-2 lg:col-span-7" novalidate>
+              <div>
+                <label for="f-name" class="mb-1.5 block text-sm font-medium text-[#0B2545]" data-fr="Nom complet">الاسم الكامل</label>
+                <input id="f-name" name="name" type="text" required autocomplete="name" class="field" placeholder="اكتب اسمك" data-fr-placeholder="Votre nom">
+              </div>
+              <div>
+                <label for="f-phone" class="mb-1.5 block text-sm font-medium text-[#0B2545]" data-fr="Téléphone">رقم الهاتف</label>
+                <input id="f-phone" name="phone" type="tel" dir="ltr" required autocomplete="tel" class="field rtl:text-right" placeholder="06XX XX XX XX">
+              </div>
+              <div class="sm:col-span-2">
+                <label for="f-day" class="mb-1.5 block text-sm font-medium text-[#0B2545]" data-fr="Jour souhaité">اليوم المفضل</label>
+                <select id="f-day" name="day" class="field">
+                  <option value="" data-fr="Choisir un jour">اختر اليوم</option>
+                  <option value="6" data-fr="Samedi">السبت</option>
+                  <option value="0" data-fr="Dimanche">الأحد</option>
+                  <option value="1" data-fr="Lundi">الإثنين</option>
+                  <option value="2" data-fr="Mardi">الثلاثاء</option>
+                  <option value="3" data-fr="Mercredi">الأربعاء</option>
+                  <option value="4" data-fr="Jeudi">الخميس</option>
+                </select>
+              </div>
+              <div class="sm:col-span-2">
+                <label for="f-note" class="mb-1.5 block text-sm font-medium text-[#0B2545]" data-fr="Remarque (facultatif)">ملاحظة (اختياري)</label>
+                <textarea id="f-note" name="note" rows="3" class="field" placeholder="مثال: ألم في الضرس، أو تفضيل وقت معيّن" data-fr-placeholder="Ex. : douleur, préférence d'horaire…"></textarea>
+              </div>
+              <div class="sm:col-span-2">
+                <button type="submit" class="btn btn-primary flex w-full py-3.5 text-base sm:w-auto sm:px-8">
+                  <svg viewBox="0 0 448 512" class="h-5 w-5" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span data-fr="Envoyer via WhatsApp">إرسال عبر WhatsApp</span>
+                </button>
+              </div>
+              <p id="form-msg" class="hidden text-sm font-medium text-rose-600 sm:col-span-2" role="alert"></p>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== التذييل ===================== -->
+  <footer class="bg-[#071C38] text-white">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+      <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-12">
+
+        <div class="lg:col-span-4">
+          <a href="#home" class="flex items-center gap-3" aria-label="Saadi Dental Clinic">
+            <span class="logo-mark">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 text-white" aria-hidden="true"><use href="#i-tooth-fill"/></svg>
+            </span>
+            <span class="font-display text-lg font-extrabold">Saadi Dental Clinic</span>
+          </a>
+          <p class="mt-4 max-w-sm text-sm leading-relaxed text-blue-100/80" data-fr="Cabinet de médecine et chirurgie dentaire — Dr Saadi. Route de Khenchela, Aïn Beïda.">عيادة طب وجراحة الأسنان — Dr. Saadi. طريق خنشلة، عين البيضاء.</p>
+          <div class="mt-5 flex items-center gap-2.5">
+            <a data-link="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" class="grid h-10 w-10 place-items-center rounded-xl bg-white/10 text-white transition hover:bg-[#1565D8]">
+              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-instagram"/></svg>
+            </a>
+            <a data-link="facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" class="grid h-10 w-10 place-items-center rounded-xl bg-white/10 text-white transition hover:bg-[#1565D8]">
+              <svg viewBox="0 0 24 24" class="h-5 w-5" aria-hidden="true"><use href="#i-facebook"/></svg>
+            </a>
+            <a data-link="maps" href="https://www.google.com/maps/search/?api=1&query=Q9VM%2B2HF%2C+A%C3%AFn+Be%C3%AFda" target="_blank" rel="noopener" aria-label="Google Maps" class="grid h-10 w-10 place-items-center rounded-xl bg-white/10 text-white transition hover:bg-[#1565D8]">
+              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-pin"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="text-sm font-bold text-white" data-fr="Liens rapides">روابط سريعة</h3>
+          <ul class="mt-4 space-y-2.5 text-sm text-blue-100/80">
+            <li><a href="#home" class="transition hover:text-white" data-fr="Accueil">الرئيسية</a></li>
+            <li><a href="#about" class="transition hover:text-white" data-fr="À propos">عن العيادة</a></li>
+            <li><a href="#services" class="transition hover:text-white" data-fr="Services">الخدمات</a></li>
+            <li><a href="#hours" class="transition hover:text-white" data-fr="Horaires">أوقات العمل</a></li>
+            <li><a href="#location" class="transition hover:text-white" data-fr="Localisation">الموقع</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="text-sm font-bold text-white" data-fr="Coordonnées">معلومات الاتصال</h3>
+          <ul class="mt-4 space-y-2.5 text-sm text-blue-100/80">
+            <li data-fr="Route de Khenchela, Aïn Beïda, Oum El Bouaghi">طريق خنشلة، عين البيضاء، أم البواقي</li>
+            <li><a href="tel:+213668790423" class="font-display transition hover:text-white"><span dir="ltr" class="inline-block">0668 79 04 23</span></a></li>
+            <li><span dir="ltr" class="font-display inline-block">Q9VM+2HF, Aïn Beïda</span></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="text-sm font-bold text-white" data-fr="Horaires">أوقات العمل</h3>
+          <ul class="mt-4 space-y-2.5 text-sm text-blue-100/80">
+            <li data-fr="Samedi – jeudi : 09:00–15:00">السبت – الخميس: 09:00–15:00</li>
+            <li data-fr="Vendredi : fermé">الجمعة: مغلق</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="border-t border-white/10">
+      <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-blue-200/70 sm:flex-row sm:px-6 lg:px-8">
+        <p>© <span id="year">2025</span> Saadi Dental Clinic. <span data-fr="Tous droits réservés.">جميع الحقوق محفوظة.</span></p>
+        <p data-fr="Aïn Beïda, wilaya d'Oum El Bouaghi">عين البيضاء، ولاية أم البواقي</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== شريط الهاتف ===================== -->
+  <div class="fixed inset-x-0 bottom-0 z-40 border-t border-[#DDE9F6] bg-white/95 px-3 py-2 shadow-[0_-8px_24px_-12px_rgba(11,37,69,.25)] backdrop-blur md:hidden">
+    <div class="grid grid-cols-3 gap-2">
+      <a href="tel:+213668790423" class="btn btn-primary flex h-12 text-sm">
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-phone"/></svg>
+        <span data-fr="Appeler">اتصل</span>
+      </a>
+      <a data-link="maps" href="https://www.google.com/maps/search/?api=1&query=Q9VM%2B2HF%2C+A%C3%AFn+Be%C3%AFda" target="_blank" rel="noopener" class="btn btn-ghost flex h-12 text-sm">
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-pin"/></svg>
+        <span data-fr="Carte">الخريطة</span>
+      </a>
+      <a data-link="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" class="btn btn-ghost flex h-12 text-sm">
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-instagram"/></svg>
+        <span>Instagram</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* =====================================================
+       *  إعدادات العيادة — غيّر الروابط هنا مرة واحدة فقط
+       * ===================================================== */
+      var CLINIC = {
+        whatsapp: '213668790423',
+        links: {
+          instagram: 'https://www.instagram.com/',   // ← ضع رابط حساب Instagram الخاص بالعيادة
+          facebook: 'https://www.facebook.com/',     // ← ضع رابط صفحة Facebook الخاصة بالعيادة
+          maps: 'https://www.google.com/maps/search/?api=1&query=Q9VM%2B2HF%2C+A%C3%AFn+Be%C3%AFda'
+        }
+      };
+
+      var $ = function (s, c) { return (c || document).querySelector(s); };
+      var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+
+      /* =====================================================
+       *  أوقات العمل (توقيت الجزائر)
+       * ===================================================== */
+      var OPEN_DAYS = [0, 1, 2, 3, 4, 6]; // الأحد → الخميس + السبت (الجمعة مغلق)
+      var OPEN_HOUR = 9, CLOSE_HOUR = 15;
+      var DAY_NAMES = {
+        0: ['الأحد', 'dimanche'],
+        1: ['الإثنين', 'lundi'],
+        2: ['الثلاثاء', 'mardi'],
+        3: ['الأربعاء', 'mercredi'],
+        4: ['الخميس', 'jeudi'],
+        5: ['الجمعة', 'vendredi'],
+        6: ['السبت', 'samedi']
+      };
+
+      var T = {
+        ar: {
+          title: 'Saadi Dental Clinic | عيادة طب وجراحة الأسنان — عين البيضاء',
+          toggle: 'FR',
+          open: 'مفتوح الآن',
+          closed: 'مغلق الآن',
+          openSub: 'نستقبلكم حتى الساعة 15:00',
+          today: 'اليوم',
+          tomorrow: 'غداً',
+          opens: function (d) { return 'يفتح ' + d + ' الساعة 09:00'; },
+          copy: 'نسخ',
+          copied: 'تم النسخ',
+          formError: 'يرجى إدخال الاسم ورقم الهاتف.',
+          waIntro: 'السلام عليكم، أود حجز موعد في عيادة Saadi Dental Clinic.',
+          waName: 'الاسم', waPhone: 'الهاتف', waDay: 'اليوم المفضل', waNote: 'ملاحظة'
+        },
+        fr: {
+          title: 'Saadi Dental Clinic | Cabinet dentaire à Aïn Beïda',
+          toggle: 'عربي',
+          open: 'Ouvert actuellement',
+          closed: 'Fermé actuellement',
+          openSub: 'Accueil jusqu\'à 15:00',
+          today: "aujourd'hui",
+          tomorrow: 'demain',
+          opens: function (d) { return 'Ouvre ' + d + ' à 09:00'; },
+          copy: 'Copier',
+          copied: 'Copié',
+          formError: 'Veuillez indiquer votre nom et votre numéro de téléphone.',
+          waIntro: 'Bonjour, je souhaite prendre rendez-vous au cabinet Saadi Dental Clinic.',
+          waName: 'Nom', waPhone: 'Téléphone', waDay: 'Jour souhaité', waNote: 'Remarque'
+        }
+      };
+
+      var lang = 'ar';
+      try {
+        var saved = localStorage.getItem('sdc-lang');
+        if (saved === 'ar' || saved === 'fr') lang = saved;
+      } catch (e) {}
+
+      /* ---------- الترجمة ---------- */
+      var i18nNodes = $$('[data-fr]');
+      var arText = new Map();
+      i18nNodes.forEach(function (n) { arText.set(n, n.textContent.trim()); });
+
+      function setLang(next) {
+        lang = next;
+        var root = document.documentElement;
+        root.lang = lang;
+        root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        document.title = T[lang].title;
+
+        i18nNodes.forEach(function (n) {
+          n.textContent = lang === 'ar' ? arText.get(n) : n.getAttribute('data-fr');
+        });
+
+        $$('[data-fr-placeholder]').forEach(function (n) {
+          if (!n.getAttribute('data-ar-placeholder')) n.setAttribute('data-ar-placeholder', n.getAttribute('placeholder') || '');
+          n.setAttribute('placeholder', lang === 'ar' ? n.getAttribute('data-ar-placeholder') : n.getAttribute('data-fr-placeholder'));
+        });
+
+        $$('[data-fr-aria]').forEach(function (n) {
+          if (!n.getAttribute('data-ar-aria')) n.setAttribute('data-ar-aria', n.getAttribute('aria-label') || '');
+          n.setAttribute('aria-label', lang === 'ar' ? n.getAttribute('data-ar-aria') : n.getAttribute('data-fr-aria'));
+        });
+
+        $$('[data-fr-alt]').forEach(function (n) {
+          if (!n.getAttribute('data-ar-alt')) n.setAttribute('data-ar-alt', n.getAttribute('alt') || '');
+          n.setAttribute('alt', lang === 'ar' ? n.getAttribute('data-ar-alt') : n.getAttribute('data-fr-alt'));
+        });
+
+        var label = $('#lang-label');
+        if (label) label.textContent = T[lang].toggle;
+
+        renderStatus();
+        renderCopy();
+
+        try { localStorage.setItem('sdc-lang', lang); } catch (e) {}
+      }
+
+      var langBtn = $('#lang-toggle');
+      if (langBtn) {
+        langBtn.addEventListener('click', function () { setLang(lang === 'ar' ? 'fr' : 'ar'); });
+      }
+
+      /* ---------- الروابط ---------- */
+      $$('[data-link]').forEach(function (a) {
+        var url = CLINIC.links[a.getAttribute('data-link')];
+        if (url) a.href = url;
+      });
+
+      /* ---------- الحالة: مفتوح / مغلق ---------- */
+      function algiersNow() {
+        try {
+          var parts = new Intl.DateTimeFormat('en-US', {
+            timeZone: 'Africa/Algiers',
+            weekday: 'short',
+            hour: '2-digit',
+            minute: '2-digit',
+            hourCycle: 'h23'
+          }).formatToParts(new Date());
+          var get = function (type) {
+            var p = parts.filter(function (x) { return x.type === type; })[0];
+            return p ? p.value : '';
+          };
+          var map = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+          var day = map[get('weekday')];
+          if (typeof day !== 'number') throw new Error('weekday');
+          return { day: day, hour: parseInt(get('hour'), 10) % 24 };
+        } catch (e) {
+          var d = new Date();
+          return { day: d.getDay(), hour: d.getHours() };
+        }
+      }
+
+      function computeStatus() {
+        var now = algiersNow();
+        var open = OPEN_DAYS.indexOf(now.day) !== -1 && now.hour >= OPEN_HOUR && now.hour < CLOSE_HOUR;
+        var next = null;
+        for (var i = 0; i <= 7; i++) {
+          var d = (now.day + i) % 7;
+          if (OPEN_DAYS.indexOf(d) !== -1 && (i > 0 || now.hour < OPEN_HOUR)) {
+            next = { offset: i, day: d };
+            break;
+          }
+        }
+        return { open: open, next: next, day: now.day };
+      }
+
+      function setText(el, text) {
+        if (el && el.textContent !== text) el.textContent = text;
+      }
+
+      function renderStatus() {
+        var s = computeStatus();
+        var t = T[lang];
+        var title = s.open ? t.open : t.closed;
+        var sub = '';
+        if (s.open) {
+          sub = t.openSub;
+        } else if (s.next) {
+          var when = s.next.offset === 0 ? t.today : s.next.offset === 1 ? t.tomorrow : DAY_NAMES[s.next.day][lang === 'ar' ? 0 : 1];
+          sub = t.opens(when);
+        }
+
+        setText($('#status-title'), title);
+        setText($('#status-sub'), sub);
+        setText($('#hero-status-text'), title);
+
+        ['#status-dot', '#hero-status-dot'].forEach(function (sel) {
+          var dot = $(sel);
+          if (!dot) return;
+          dot.classList.toggle('is-open', s.open);
+          dot.classList.toggle('is-closed', !s.open);
+        });
+
+        $$('#hours-list [data-day]').forEach(function (row) {
+          var isToday = parseInt(row.getAttribute('data-day'), 10) === s.day;
+          row.classList.toggle('is-today', isToday);
+          if (isToday) row.setAttribute('aria-current', 'date'); else row.removeAttribute('aria-current');
+        });
+      }
+
+      /* ---------- نسخ الرمز الجغرافي ---------- */
+      var copyBtn = $('#copy-code'), copyLabel = $('#copy-label');
+      var copied = false;
+
+      function renderCopy() {
+        setText(copyLabel, copied ? T[lang].copied : T[lang].copy);
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var text = copyBtn.getAttribute('data-code');
+          var done = function () {
+            copied = true;
+            renderCopy();
+            setTimeout(function () { copied = false; renderCopy(); }, 1800);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, fallback);
+          } else {
+            fallback();
+          }
+          function fallback() {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+            done();
+          }
+        });
+      }
+
+      /* ---------- قائمة الهاتف ---------- */
+      var menuBtn = $('#menu-btn'), mobileMenu = $('#mobile-menu');
+      var iconOpen = $('#menu-open'), iconClose = $('#menu-close');
+
+      function setMenu(open) {
+        if (!menuBtn || !mobileMenu) return;
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        mobileMenu.classList.toggle('hidden', !open);
+        iconOpen.classList.toggle('hidden', open);
+        iconClose.classList.toggle('hidden', !open);
+      }
+
+      if (menuBtn) {
+        menuBtn.addEventListener('click', function () {
+          setMenu(menuBtn.getAttribute('aria-expanded') !== 'true');
+        });
+      }
+      if (mobileMenu) {
+        $$('a', mobileMenu).forEach(function (a) {
+          a.addEventListener('click', function () { setMenu(false); });
+        });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') setMenu(false);
+      });
+
+      /* ---------- ظهور العناصر عند التمرير ---------- */
+      var reveals = $$('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-in');
+              io.unobserve(entry.target);
+              setTimeout(function () { entry.target.style.transitionDelay = '0ms'; }, 1300);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        reveals.forEach(function (el) { io.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-in'); });
+      }
+
+      /* ---------- تمييز القسم الحالي في القائمة ---------- */
+      var sections = $$('main section[id]');
+      var navLinks = $$('header .nav-link');
+      if ('IntersectionObserver' in window && sections.length) {
+        var navIo = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            var id = '#' + entry.target.id;
+            navLinks.forEach(function (link) {
+              if (link.getAttribute('href') === id) link.setAttribute('aria-current', 'true');
+              else link.removeAttribute('aria-current');
+            });
+          });
+        }, { rootMargin: '-45% 0px -50% 0px' });
+        sections.forEach(function (sec) { navIo.observe(sec); });
+      }
+
+      /* ---------- شريط التقدم ---------- */
+      var progress = $('#progress');
+      var ticking = false;
+      function onScroll() {
+        if (ticking) return;
+        ticking = true;
+        window.requestAnimationFrame(function () {
+          var max = document.documentElement.scrollHeight - window.innerHeight;
+          var p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+          if (progress) progress.style.transform = 'scaleX(' + p + ')';
+          ticking = false;
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll);
+
+      /* ---------- نموذج طلب الموعد (WhatsApp) ---------- */
+      var form = $('#booking-form'), formMsg = $('#form-msg');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = $('#f-name').value.trim();
+          var phone = $('#f-phone').value.trim();
+          var daySel = $('#f-day');
+          var day = daySel.value ? daySel.options[daySel.selectedIndex].text : '';
+          var note = $('#f-note').value.trim();
+          var t = T[lang];
+
+          if (!name || !phone) {
+            formMsg.textContent = t.formError;
+            formMsg.classList.remove('hidden');
+            (name ? $('#f-phone') : $('#f-name')).focus();
+            return;
+          }
+          formMsg.classList.add('hidden');
+
+          var lines = [t.waIntro, t.waName + ': ' + name, t.waPhone + ': ' + phone];
+          if (day) lines.push(t.waDay + ': ' + day);
+          if (note) lines.push(t.waNote + ': ' + note);
+
+          var url = 'https://wa.me/' + CLINIC.whatsapp + '?text=' + encodeURIComponent(lines.join('\n'));
+          window.open(url, '_blank', 'noopener');
+        });
+      }
+
+      /* ---------- تشغيل ---------- */
+      var year = $('#year');
+      if (year) year.textContent = new Date().getFullYear();
+
+      setLang(lang);
+      onScroll();
+      setInterval(renderStatus, 60000);
+      document.addEventListener('visibilitychange', function () {
+        if (!document.hidden) renderStatus();
+      });
+    })();
+  </script>
+</body>
+</html>
